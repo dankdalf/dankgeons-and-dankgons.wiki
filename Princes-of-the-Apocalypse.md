@@ -3,6 +3,7 @@
 - [[Schmlonathan]]
 - [[Stephen Stavveth]]
 - [[The Prince of Dankness]]
+- [[Winston]]
 
 # Background
 - All characters are part of the Zhentarian faction
